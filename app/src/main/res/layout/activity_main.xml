@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_background"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="32dp">
+
+        <!-- App Title -->
+        <TextView
+            android:id="@+id/appTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="ScaleLog"
+            android:textColor="#C8BCFF"
+            android:textSize="32sp"
+            android:textStyle="bold"
+            android:layout_marginTop="30dp"
+            android:layout_marginBottom="28dp"
+            android:letterSpacing="0.04"
+            android:fontFamily="sans-serif-medium"/>
+
+        <!-- Weight Input -->
+        <EditText
+            android:id="@+id/etWeight"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:layout_marginBottom="12dp"
+            android:background="@drawable/rounded_textview"
+            android:hint="Enter weight (kg or lb)"
+            android:inputType="numberDecimal"
+            android:padding="16dp"
+            android:textColor="#000000"
+            android:textColorHint="#B0A8D0"
+            android:textSize="18sp"
+            android:elevation="2dp"/>
+
+        <!-- Date Input -->
+        <EditText
+            android:id="@+id/etDate"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:layout_marginBottom="22dp"
+            android:background="@drawable/rounded_textview"
+            android:hint="Date (YYYY-MM-DD, default: today)"
+            android:focusable="false"
+            android:clickable="true"
+            android:padding="16dp"
+            android:textColor="#000000"
+            android:textColorHint="#B0A8D0"
+            android:textSize="18sp"
+            android:elevation="2dp"/>
+
+        <!-- Log Weight Button (primary color) -->
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnLogWeight"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:layout_marginBottom="26dp"
+            app:cornerRadius="16dp"
+            android:text="Log Weight"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:elevation="4dp"
+            android:textSize="18sp"
+            android:background="@drawable/primary_button" />
+
+        <!-- Fake Chart as a Custom View -->
+        <com.khit.test.myapplication.FakeChartView
+            android:id="@+id/graph"
+            android:layout_width="match_parent"
+            android:layout_height="220dp"
+            android:layout_marginBottom="22dp"
+            android:background="@drawable/rounded_textview"/>
+
+        <!-- Weight Stats (Current / Highest / Lowest / Average) -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="18dp"
+            app:cardElevation="3dp"
+            android:layout_marginBottom="18dp"
+            app:cardBackgroundColor="#23213A">
+
+            <LinearLayout
+                android:orientation="horizontal"
+                android:gravity="center"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="12dp">
+
+                <TextView
+                    android:id="@+id/tvCurrentWeight"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Current: --"
+                    android:textColor="#C8BCFF"
+                    android:textSize="16sp"
+                    android:textAlignment="center"/>
+
+                <TextView
+                    android:id="@+id/tvHighestWeight"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Highest: --"
+                    android:textColor="#C8BCFF"
+                    android:textSize="16sp"
+                    android:textAlignment="center"/>
+
+                <TextView
+                    android:id="@+id/tvLowestWeight"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Lowest: --"
+                    android:textColor="#C8BCFF"
+                    android:textSize="16sp"
+                    android:textAlignment="center"/>
+
+                <TextView
+                    android:id="@+id/tvAverageWeight"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Avg: --"
+                    android:textColor="#B0A8D0"
+                    android:textSize="16sp"
+                    android:textAlignment="center"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Motivational Message -->
+        <TextView
+            android:id="@+id/tvMotivation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="36dp"
+            android:background="@drawable/rounded_textview"
+            android:elevation="2dp"
+            android:padding="16dp"
+            android:text="Stay consistent and reach your goal!"
+            android:textAlignment="center"
+            android:textColor="#2B2D30"
+            android:textSize="17sp" />
+
+        <!-- About Button (primary color) -->
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnAbout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            android:elevation="2dp"
+            android:text="About"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            app:cornerRadius="16dp"
+            android:background="@drawable/stop" />
+    </LinearLayout>
+</ScrollView>

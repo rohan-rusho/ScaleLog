@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_background"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="32dp">
+
+        <!-- Big App Icon -->
+        <ImageView
+            android:id="@+id/appIcon"
+            android:layout_width="110dp"
+            android:layout_height="110dp"
+            android:src="@drawable/logo"
+            android:contentDescription="ScaleLog App Icon"
+            android:layout_marginTop="36dp"
+            android:layout_marginBottom="24dp"
+            android:background="@drawable/rounded_textview"
+            android:padding="14dp"
+            android:elevation="8dp"/>
+
+        <!-- App Title -->
+        <TextView
+            android:id="@+id/appTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="ScaleLog"
+            android:textColor="#C8BCFF"
+            android:textSize="34sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="18dp"/>
+
+        <!-- About Text -->
+        <TextView
+            android:id="@+id/appAbout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ScaleLog helps you effortlessly track, record, and visualize your weight over time. Set goals, view progress charts, and stay motivated on your health journey with a clean, user-friendly interface."
+            android:textColor="#D9D6E6"
+            android:textSize="18sp"
+            android:textAlignment="center"
+            android:lineSpacingExtra="8dp"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- Version or copyright -->
+        <TextView
+            android:id="@+id/appVersion"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="© 2025 ScaleLog"
+            android:textColor="#B0A8D0"
+            android:textSize="15sp"
+            android:textAlignment="center"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="32dp"/>
+
+    </LinearLayout>
+</ScrollView>
